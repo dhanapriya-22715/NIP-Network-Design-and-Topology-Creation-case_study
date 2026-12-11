@@ -19,6 +19,8 @@
 - Copper straight-through (switch/end device) and cross-over (router-router) cables
 
 ### Network Topology Diagram
+
+
 Cabling summary:
 - `R1 G0/0` ↔ `SW1 G0/1` (trunk); `SW1 F0/1` ↔ `SW2 G0/1` (trunk); `SW1 F0/2` ↔ `SW3 G0/1` (trunk)
 - `SW2`: `PC1`–`PC6` (`F0/1`–`6`, VLAN 10); `SW3`: `PC7`–`PC12` (`F0/1`–`6`, VLAN 20) and `SRV1`–`SRV3` (`F0/7`–`9`, VLAN 30)
