@@ -19,6 +19,7 @@
 - Copper straight-through (switch/end device) and cross-over (router-router) cables
 
 ### Network Topology Diagram
+<img width="1911" height="1130" alt="image" src="https://github.com/user-attachments/assets/d7ccd8b1-c844-47c2-be3e-d90fd5b88238" />
 
 
 Cabling summary:
