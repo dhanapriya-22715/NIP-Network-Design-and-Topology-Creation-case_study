@@ -212,6 +212,8 @@ The campus LAN was designed with 30 nodes, segmented into VLANs with router-on-a
 - Straight-through, cross-over, and serial DCE/DTE cables
 
 ### Network Topology Diagram
+<img width="1911" height="1130" alt="image" src="https://github.com/user-attachments/assets/0e8a2854-c56e-44d4-b91c-ee0b4611a585" />
+
 Cabling summary:
 - `R-HQ G0/0` ↔ `SW1 G0/1`; `SW1 F0/24` ↔ `SW2 F0/24` (HQ LAN, 4 PCs + 2 servers)
 - `R-B1 G0/0` ↔ `SW3 G0/1`; `SW3 F0/24` ↔ `SW4 F0/24` (5 PCs)
@@ -346,6 +348,10 @@ The branch office network was built with 30 nodes. Static routes at HQ and defau
 - Copper straight-through and cross-over cables
 
 ### Network Topology Diagram
+<img width="1911" height="1130" alt="image" src="https://github.com/user-attachments/assets/d28aa396-2088-4782-b1e2-766edbd5e50e" />
+
+
+
 Cabling summary:
 - `R1 G0/0` ↔ `CSW1 G0/1` (trunk); `CSW1 F0/1` ↔ `CSW2 F0/1` (trunk)
 - `CSW1 F0/2` ↔ `DSW1 F0/1`; `CSW1 F0/3` ↔ `DSW2 F0/1`; `CSW2 F0/2` ↔ `DSW1 F0/2`; `CSW2 F0/3` ↔ `DSW2 F0/2` (all trunks)
